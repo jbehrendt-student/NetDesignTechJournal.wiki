@@ -4,7 +4,7 @@ Navigate to the following pages by selecting them from the sidebar -->
 
 [Cisco Switch/Router commands and modes](https://github.com/jbehrendt-student/NetDesignTechJournal/wiki/Cisco-Switch-Router-commands-and-modes)
 
-Commands to create VLANS on a switch
+[Commands to create VLANS on a switch](https://github.com/jbehrendt-student/NetDesignTechJournal/wiki/Commands-to-create-VLANS-on-a-switch)
 
 Setting access and trunk ports on a switch
 
