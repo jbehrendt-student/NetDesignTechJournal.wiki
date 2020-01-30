@@ -2,7 +2,7 @@
 
 Navigate to the following pages by selecting them from the sidebar -->
 
-Cisco Switch/Router commands and modes
+[Cisco Switch/Router commands and modes](https://github.com/jbehrendt-student/NetDesignTechJournal/wiki/Cisco-Switch-Router-commands-and-modes)
 
 Commands to create VLANS on a switch
 
