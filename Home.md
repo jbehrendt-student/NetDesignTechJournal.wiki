@@ -1,5 +1,7 @@
 **Lab 2-1 Subnet Design**
 
+Navigate to the following pages by selecting them from the sidebar -->
+
 Cisco Switch/Router commands and modes
 
 Commands to create VLANS on a switch
