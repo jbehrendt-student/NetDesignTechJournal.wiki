@@ -1,0 +1,6 @@
+Lab 2-1 Subnet Design
+
+Cisco Switch/Router commands and modes
+Commands to create VLANS on a switch
+Setting access and trunk ports on a switch
+Configure interfaces in "ranges"
