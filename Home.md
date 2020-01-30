@@ -1,4 +1,4 @@
-Lab 2-1 Subnet Design
+**Lab 2-1 Subnet Design**
 
 Cisco Switch/Router commands and modes
 
