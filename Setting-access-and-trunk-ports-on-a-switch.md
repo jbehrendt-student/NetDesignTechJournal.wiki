@@ -17,4 +17,7 @@ Specifies which VLAN this access port will carry traffic for. This command must 
 switch(config-if)# _**switchport access vlan (vlan-id)**_
 
 
+
+
+
 [Cisco's resource](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus5000/sw/configuration/guide/cli/CLIConfigurationGuide/AccessTrunk.html)
