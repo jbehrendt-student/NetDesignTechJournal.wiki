@@ -8,4 +8,4 @@ Navigate to the following pages by selecting them from the sidebar -->
 
 Setting access and trunk ports on a switch
 
-Configure interfaces in "ranges"
+[Configure interfaces in "ranges"](https://github.com/jbehrendt-student/NetDesignTechJournal/wiki/Configure-interfaces-in-%22ranges%22)
