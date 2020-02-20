@@ -8,6 +8,8 @@
 
 [Configure interfaces in "ranges"](https://github.com/jbehrendt-student/NetDesignTechJournal/wiki/Configure-interfaces-in-%22ranges%22)
 
+
+
 [Setting Access and Trunk ports on a switch](https://github.com/jbehrendt-student/NetDesignTechJournal/wiki/Setting-access-and-trunk-ports-on-a-switch)
 
 
