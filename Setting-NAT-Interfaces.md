@@ -11,7 +11,7 @@ Summary:
 10. ip nat outside
 11. end
 
-Syntax example from lab 5-1:
+**Syntax example from lab 5-1:**
 
 enable
 
