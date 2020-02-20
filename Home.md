@@ -12,4 +12,6 @@
 
 [Lab 5-1 Setting NAT Interfaces (with examples)](https://github.com/jbehrendt-student/NetDesignTechJournal/wiki/Lab-5-1%3A-Setting-NAT-Interfaces-%28with-examples-for-static-NAT%29/_edit)
 
+[Lab 5-2 Commands to Configure PAT (with examples)](https://github.com/jbehrendt-student/NetDesignTechJournal/wiki/Lab-5-2:-Commands-to-configure-PAT-(with-examples))
+
 
